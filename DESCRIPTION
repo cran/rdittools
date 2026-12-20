@@ -1,0 +1,25 @@
+Package: rdittools
+Title: Parametric and Non-Parametric Regression Discontinuity in Time
+Version: 0.1.0
+Authors@R: 
+    person(
+      given = "Aska",
+      family = "Salsabila",
+      role = c("aut", "cre"),
+      email = "askasalsabila5@gmail.com"
+    )
+Description: Provides a unified workflow for conducting Regression Discontinuity
+    in Time (RDiT) analysis. Includes utilities for centering time running
+    variables, standardizing covariates, fitting parametric polynomial models
+    with autocorrelation diagnostics, estimating local average treatment effects
+    (LATE) across multiple kernel functions, running placebo cutoff tests, and
+    visualizing discontinuity trends.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: cobalt, ggplot2, lmtest, rdrobust, rlang, stats
+NeedsCompilation: no
+Packaged: 2026-11-26 11:06:48 UTC; askas
+Author: Aska Salsabila [aut, cre]
+Maintainer: Aska Salsabila <askasalsabila5@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-20 20:30:02 UTC

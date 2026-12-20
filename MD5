@@ -1,0 +1,16 @@
+ae78751da3dd702eee945911fb2a0eae *DESCRIPTION
+f62afad0de6c6d702a38aa30d6034fd5 *LICENSE
+1c292d38efa27d14e35cbae8a7e604dd *NAMESPACE
+ed83f414cd9764574131691214d48967 *NEWS.md
+1feb31cdec4fd22c3cfcf67c068f5c31 *R/estimate_rdit_late.R
+db4c34985549e3bf2258a983d9435a26 *R/fit_rdit_parametric.R
+3746a2aa0c2e6e4ce9ed9af27fe7280e *R/plot_rdit.R
+1f6ef4f79857b59fe23eb955d559cb4a *R/prep_rdit_data.R
+9011b337239b8728f5caa54c36157152 *R/run_rdit_placebo.R
+40ea08b14d90137530ddd74d72c12f7b *R/summarize_rdit_desc.R
+6d79a0f878a2e9728897cfc6689d943c *man/estimate_rdit_late.Rd
+55dd5eef88a0b05b725bbe949dfe1fbe *man/fit_rdit_parametric.Rd
+04df829a3594a643be924631424bd83d *man/plot_rdit.Rd
+0bdd43f7f908cf52f50abfd9600df21f *man/prep_rdit_data.Rd
+eaf21e8e72f4179beee3416557094489 *man/run_rdit_placebo.Rd
+3e7469b759fda860e9c0d96c464449e8 *man/summarize_rdit_desc.Rd
